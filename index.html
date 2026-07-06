@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AI Traffic Demand Prediction</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+<div class="card shadow-lg p-5 main-card">
+
+<h1 class="text-center mb-3">
+
+🚦 AI Traffic Demand Prediction
+
+</h1>
+
+<p class="text-center text-light">
+
+LightGBM + XGBoost Intelligent Traffic Forecasting
+
+</p>
+
+<form action="/predict" method="POST">
+
+<div class="row">
+
+<div class="col-md-6 mb-3">
+
+<label>Holiday</label>
+
+<input class="form-control" name="holiday">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Temperature (K)</label>
+
+<input class="form-control" name="temp">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Rain (1h)</label>
+
+<input class="form-control" name="rain">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Snow (1h)</label>
+
+<input class="form-control" name="snow">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Cloud Percentage</label>
+
+<input class="form-control" name="clouds">
+
+</div>
+
+<div class="col-md-6 mb-3">
+
+<label>Weather</label>
+
+<select class="form-control" name="weather">
+
+<option>Clear</option>
+
+<option>Clouds</option>
+
+<option>Rain</option>
+
+<option>Mist</option>
+
+<option>Fog</option>
+
+<option>Snow</option>
+
+<option>Thunderstorm</option>
+
+</select>
+
+</div>
+
+<div class="col-12 mb-4">
+
+<label>Date & Time</label>
+
+<input class="form-control" type="datetime-local" name="datetime">
+
+</div>
+
+</div>
+
+<div class="text-center">
+
+<button class="btn btn-primary btn-lg px-5">
+
+Predict Traffic
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
